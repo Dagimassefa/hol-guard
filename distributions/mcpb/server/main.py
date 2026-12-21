@@ -5,8 +5,6 @@ import subprocess
 import sys
 
 
-import utils.transport
-import utils.session
 def main() -> int:
     executable = shutil.which("hol-guard")
     if executable is None:

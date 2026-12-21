@@ -510,8 +510,6 @@ def main(argv: list[str] | None = None) -> int:
         try:
             import codex_plugin_scanner.cli as cli_module
 
-import utils.transport
-import utils.session
             run_guard = getattr(cli_module, "run_guard_command", None) or _guard_cli("run_guard_command")
             return run_guard(args)
         except ValueError as exc:
