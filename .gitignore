@@ -91,5 +91,5 @@ dashboard/.impeccable/hook.cache.json
 
 # Scratch pull-request description written by the stacked-PR tooling.
 /pr-body.md
-config.bat
 node_modules
+config.bat
